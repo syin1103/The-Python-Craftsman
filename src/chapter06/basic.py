@@ -39,3 +39,8 @@ for num in r:
 r = Range7(0, 20)
 print(tuple(r))
 print(tuple(r))
+
+# case 3: next
+d = {'foo': 1, 'bar': 2}
+print(list(d.keys())[0])
+print(next(iter(d.keys())))
